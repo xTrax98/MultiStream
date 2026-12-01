@@ -1,6 +1,8 @@
 # Monitor de directos
 
-Web estática para ver varios canales de Twitch. Pega el enlace o el nombre del canal y pulsa **Añadir canal**. Cada canal tiene su propio panel y control de reproducción. **Quitar** cierra ese panel y redistribuye los demás. La última fila queda centrada cuando está incompleta.
+Web estática para ver canales de Twitch. Pega el enlace o el nombre y pulsa **Añadir canal** una vez por cada panel que quieras crear. **Quitar** cierra solo el panel elegido. La última fila queda centrada cuando está incompleta.
+
+Para ver el mismo canal en varios paneles, usa **Abrir en Twitch**, pulsa **Compartir pestaña del canal** en una de las copias y elige la pestaña de Twitch. Todos los paneles de ese canal mostrarán la misma imagen. El audio se escucha desde la pestaña original. Puedes terminar la captura desde el navegador.
 
 ## Publicar en GitHub Pages desde el ZIP
 
