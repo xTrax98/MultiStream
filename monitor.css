@@ -1,0 +1,24 @@
+* { box-sizing: border-box }
+:root { font-family: Inter, "Segoe UI", sans-serif; background: #101316; color: #f3f5f6; color-scheme: dark }
+body { margin: 0 }
+main { width: min(100% - 32px, 1640px); margin: clamp(24px, 4vw, 64px) auto }
+h1 { margin: 0 0 28px; font-size: clamp(2.2rem,4.2vw,4.1rem); line-height: 1.06; letter-spacing: -.055em }
+form { max-width: 46rem; margin-bottom: 32px }
+label { display: block; font-weight: 600; margin-bottom: 8px }
+.controls { display: flex; flex-wrap: wrap; gap: 8px }
+input { flex: 1 1 16rem; min-width: 0; border: 1px solid #536167; border-radius: 8px; padding: 12px 14px; background: #171d21; color: inherit; font: inherit }
+button { font: inherit; font-weight: 650; color: #10251c; background: #80eab4; border: 0; border-radius: 8px; padding: 12px 18px; cursor: pointer }
+:focus-visible { outline: 2px solid #83f1ba; outline-offset: 3px }
+.wall-header, article header { display: flex; align-items: center; justify-content: space-between; gap: 12px }
+.wall-header { padding: 16px 0; border-top: 1px solid #394047 }
+h2 { margin: 0; font-size: 1.2rem }
+#count, #empty { color: #bbc6ca }
+#empty { padding: 40px 16px; text-align: center; border: 1px dashed #465057; border-radius: 10px; margin: 0 }
+#wall { display: flex; flex-wrap: wrap; justify-content: center; gap: 16px }
+article { flex: 0 0 var(--panel-width,100%); min-width: 0; background: #171d21; border-radius: 10px; box-shadow: inset 0 0 0 1px #394047; overflow: hidden }
+article header { padding: 10px 14px }
+h3 { margin: 0; font-size: 1.05rem; overflow-wrap: anywhere }
+.remove { padding: 7px 12px; color: #d7e2dd; background: #303b37; font-size: .9rem }
+.player iframe { width: 100%; aspect-ratio: 16/9; min-height: 300px; display: block; border: 0; background: #090b0d }
+article a { display: inline-block; margin: 10px 14px; color: #91e8bd }
+.player p { margin: 0; padding: 16px 14px; color: #bbc6ca }
