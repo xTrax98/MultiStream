@@ -2,7 +2,7 @@
 
 Web estática para ver canales de Twitch. Pega el enlace o el nombre y pulsa **Añadir canal** una vez por cada panel que quieras crear. **Quitar** cierra solo el panel elegido. La última fila queda centrada cuando está incompleta.
 
-Para ver el mismo canal en varios paneles, usa **Abrir en Twitch**, pulsa **Compartir pestaña del canal** en una de las copias y elige la pestaña de Twitch. Todos los paneles de ese canal mostrarán la misma imagen. El audio se escucha desde la pestaña original. Puedes terminar la captura desde el navegador.
+Cada panel incorpora el reproductor oficial de Twitch, incluso si añades el mismo canal varias veces. Pulsa **Reproducir** en cada panel que quieras ver. Puedes pausar y ajustar el volumen de cada uno por separado.
 
 ## Publicar en GitHub Pages desde el ZIP
 

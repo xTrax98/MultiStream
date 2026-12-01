@@ -19,7 +19,6 @@ article { flex: 0 0 var(--panel-width,100%); min-width: 0; background: #171d21; 
 article header { padding: 10px 14px }
 h3 { margin: 0; font-size: 1.05rem; overflow-wrap: anywhere }
 .remove { padding: 7px 12px; color: #d7e2dd; background: #303b37; font-size: .9rem }
-.player iframe, .player video { width: 100%; aspect-ratio: 16/9; min-height: 300px; display: block; border: 0; background: #090b0d }
-.player button { margin: 0 14px 14px }
+.player iframe { width: 100%; aspect-ratio: 16/9; min-height: 300px; display: block; border: 0; background: #090b0d }
 article a { display: inline-block; margin: 10px 14px; color: #91e8bd }
 .player p { margin: 0; padding: 16px 14px; color: #bbc6ca }
